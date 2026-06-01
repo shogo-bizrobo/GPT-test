@@ -1,0 +1,1 @@
+"""Slack verification request collector."""
